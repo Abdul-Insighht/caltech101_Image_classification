@@ -1,8 +1,29 @@
-# Caltech-101 Multi-Class Image Classification
+# Caltech-101 Multi-Class Image Classification (ResNet-18)
 
-Modular PyTorch/DL image classification pipeline on **Caltech-101** featuring `config.py`, `dataset.py`, `model.py`, `train.py`, `evaluate.py`, and full evaluation reports (`Report.html`, `Report.pdf`).
+Modular **PyTorch** image classification system on the **Caltech-101** benchmark using **ResNet-18**, stratified train/validation/test splitting, reproducible configuration, and automated HTML/PDF evaluation reporting.
 
-## Quick Start
+## Key Features
+- **Stratified Dataset Pipeline**: Preserves class balance across 101 object categories despite severe class-count skew in Caltech-101.
+- **Centralized Experiment Configuration**: Isolates hyperparameters, transforms, and output paths for repeatable runs.
+- **Comprehensive Reporting**: Generates accuracy, per-class metrics, confusion matrices, and formatted evaluation reports (`Report.html`, `Report.pdf`).
+
+## Project Structure
+```
+caltech101_Image_classification/
+├── config.py       # Hyperparameters & paths
+├── dataset.py      # Stratified splitting, preprocessing & DataLoaders
+├── model.py        # ResNet-18 classifier architecture
+├── train.py        # Training loop
+├── evaluate.py     # Metrics & visualization generation
+├── main.py         # End-to-end entrypoint
+├── Report.html / Report.pdf
+└── requirements.txt
+```
+
+## Tech Stack
+Python · PyTorch · Torchvision (ResNet-18) · NumPy · Matplotlib · Scikit-learn
+
+## Installation & Usage
 ```bash
 git clone https://github.com/Abdul-Insighht/caltech101_Image_classification.git
 cd caltech101_Image_classification
