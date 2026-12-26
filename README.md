@@ -1,5 +1,9 @@
 # Caltech-101 Multi-Class Image Classification (ResNet-18)
 
+[![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![PyTorch](https://img.shields.io/badge/PyTorch-ResNet--18-EE4C2C?logo=pytorch&logoColor=white)](https://pytorch.org/)
+
+
 Modular **PyTorch** image classification system on the **Caltech-101** benchmark using **ResNet-18**, stratified train/validation/test splitting, reproducible configuration, and automated HTML/PDF evaluation reporting.
 
 ## Key Features
